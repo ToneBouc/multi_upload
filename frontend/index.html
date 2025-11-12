@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Direct vers S3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Upload Direct vers S3</h1>
+        
+        <div class="upload-section">
+            <label for="fileInput" class="file-label">
+                <span>Sélectionner des fichiers</span>
+                <input type="file" id="fileInput" multiple>
+            </label>
+            
+            <button id="uploadBtn" class="upload-btn" disabled>Uploader</button>
+        </div>
+
+        <div id="progressSection" class="progress-section" style="display: none;">
+            <div class="progress-bar-container">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+            <div id="progressText" class="progress-text">0 / 0 fichiers</div>
+        </div>
+
+        <div id="fileList" class="file-list"></div>
+
+        <div id="errorMessage" class="error-message" style="display: none;"></div>
+    </div>
+
+    <script type="module" src="upload.js"></script>
+</body>
+</html>
+
